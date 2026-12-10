@@ -59,7 +59,7 @@
 |paho-mqtt|2.1.0|OSI Approved|
 |pandas|2.3.3|BSD|
 |pathspec|1.1.1|Mozilla Public License 2.0 (MPL 2.0)|
-|pip|26.3|Apache 2.0<br/>MIT<br/>New BSD<br/>Simplified BSD|
+|pip|26.3.1|Apache 2.0<br/>MIT<br/>New BSD<br/>Simplified BSD|
 |pip-tools|7.7.0|unknown|
 |platformdirs|4.12.4|MIT|
 |pluggy|1.7.0|MIT|
