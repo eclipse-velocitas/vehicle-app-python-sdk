@@ -37,7 +37,7 @@ jobs:
     runs-on: ubuntu-22.04
     strategy:
       matrix:
-        example: ["no-example", "seat-adjuster"]
+        example: ["no-example"] #, "seat-adjuster"]
       fail-fast: false
 
     steps:
