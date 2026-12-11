@@ -27,6 +27,11 @@ The usage of the `sdv.databroker.v1` API is completely removed from this SDK now
 KUKSA Databroker was deprecated already for a long time and was recently removed there. Be aware that
 the support for conditions within subscription queries is also removed with that migration.
 
+Be aware that `.project-creation` as well as the `seat-adjuster` example internally still reference
+the SDK version 0.15.7. This is by intention as the Velocitas app template repositories are not yet
+migrated. But you can still run the `seat-adjuster` example within the SDK repository and it will
+use the new SDK version.
+
 ## Prerequisites
 
 - Python 3.10 or later is required to use this package.

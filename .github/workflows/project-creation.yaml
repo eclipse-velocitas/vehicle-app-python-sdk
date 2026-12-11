@@ -37,7 +37,8 @@ jobs:
     runs-on: ubuntu-22.04
     strategy:
       matrix:
-        example: ["no-example", "seat-adjuster"]
+        example: ["no-example"]
+        #, "seat-adjuster"]  <-- Re-enable once Kanto runtime is fixed https://github.com/eclipse-velocitas/devenv-runtimes/issues/90
       fail-fast: false
 
     steps:
